@@ -1,0 +1,216 @@
+{
+  "model": "Logistic Regression (from scratch, batch gradient descent)",
+  "features": [
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "wrong_fragment",
+    "hot",
+    "logged_in",
+    "num_compromised",
+    "count",
+    "srv_count",
+    "serror_rate",
+    "same_srv_rate",
+    "diff_srv_rate",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "dst_host_same_srv_rate"
+  ],
+  "scaler_means": [
+    423.5804166666667,
+    10454.882916666667,
+    2926.749375,
+    0.03166666666666667,
+    0.19291666666666665,
+    0.3804166666666667,
+    0.218125,
+    80.33604166666667,
+    28.083333333333332,
+    0.2925937499999997,
+    0.6588229166666839,
+    0.06015416666666705,
+    181.21458333333334,
+    112.16645833333334,
+    0.516135416666685
+  ],
+  "scaler_stds": [
+    3317.422300991676,
+    177098.33574385892,
+    76430.66920266324,
+    0.3031730345675408,
+    2.0533184100512973,
+    0.4854892649574144,
+    10.038743936254663,
+    108.16974407999433,
+    71.29152104017783,
+    0.4512687225600008,
+    0.43816346109813137,
+    0.1682632398930461,
+    99.51373332690883,
+    108.60674280766268,
+    0.4444985967308155
+  ],
+  "weights": [
+    0.3487481228847644,
+    0.06088017285284315,
+    0.011438828521603026,
+    0.5381219392003382,
+    0.30721023606423564,
+    -1.175721953660056,
+    -0.04929981722604937,
+    1.0229793350148673,
+    -0.1689007520876498,
+    1.1649945871244998,
+    -1.3339418711445474,
+    -0.2679736084946697,
+    -0.5184870699601234,
+    -1.2551627117983082,
+    0.6984488878428288
+  ],
+  "bias": 0.43641796884632733,
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "iterations": 1000,
+    "threshold": 0.5
+  },
+  "test_metrics": {
+    "accuracy": 0.9241666666666667,
+    "confusion_matrix": [
+      [
+        561,
+        39
+      ],
+      [
+        52,
+        548
+      ]
+    ],
+    "per_class": {
+      "0": {
+        "precision": 0.9151712887438825,
+        "recall": 0.935,
+        "f1": 0.9249793899422919
+      },
+      "1": {
+        "precision": 0.9335604770017035,
+        "recall": 0.9133333333333333,
+        "f1": 0.923336141533277
+      }
+    },
+    "macro_f1": 0.9241577657377844
+  },
+  "feature_stats": {
+    "duration": {
+      "min": 0.0,
+      "max": 42569.0,
+      "median": 0.0
+    },
+    "src_bytes": {
+      "min": 0.0,
+      "max": 16980503.0,
+      "median": 43.0
+    },
+    "dst_bytes": {
+      "min": 0.0,
+      "max": 5149533.0,
+      "median": 0.0
+    },
+    "wrong_fragment": {
+      "min": 0.0,
+      "max": 3.0,
+      "median": 0.0
+    },
+    "hot": {
+      "min": 0.0,
+      "max": 30.0,
+      "median": 0.0
+    },
+    "logged_in": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "num_compromised": {
+      "min": 0.0,
+      "max": 520.0,
+      "median": 0.0
+    },
+    "count": {
+      "min": 0.0,
+      "max": 511.0,
+      "median": 15.0
+    },
+    "srv_count": {
+      "min": 0.0,
+      "max": 511.0,
+      "median": 8.0
+    },
+    "serror_rate": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "same_srv_rate": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "diff_srv_rate": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    },
+    "dst_host_count": {
+      "min": 1.0,
+      "max": 255.0,
+      "median": 255.0
+    },
+    "dst_host_srv_count": {
+      "min": 1.0,
+      "max": 255.0,
+      "median": 60.0
+    },
+    "dst_host_same_srv_rate": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.49
+    }
+  },
+  "examples": {
+    "normal": {
+      "duration": 0.0,
+      "src_bytes": 302.0,
+      "dst_bytes": 2861.0,
+      "wrong_fragment": 0.0,
+      "hot": 0.0,
+      "logged_in": 1.0,
+      "num_compromised": 0.0,
+      "count": 2.0,
+      "srv_count": 22.0,
+      "serror_rate": 0.0,
+      "same_srv_rate": 1.0,
+      "diff_srv_rate": 0.0,
+      "dst_host_count": 255.0,
+      "dst_host_srv_count": 255.0,
+      "dst_host_same_srv_rate": 1.0
+    },
+    "attack": {
+      "duration": 0.0,
+      "src_bytes": 0.0,
+      "dst_bytes": 0.0,
+      "wrong_fragment": 0.0,
+      "hot": 0.0,
+      "logged_in": 0.0,
+      "num_compromised": 0.0,
+      "count": 212.0,
+      "srv_count": 7.0,
+      "serror_rate": 1.0,
+      "same_srv_rate": 0.03,
+      "diff_srv_rate": 0.05,
+      "dst_host_count": 16.0,
+      "dst_host_srv_count": 7.0,
+      "dst_host_same_srv_rate": 0.44
+    }
+  }
+}
